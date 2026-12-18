@@ -1,0 +1,21 @@
+# Godot 4
+.godot/
+*.translation
+export/
+build/
+android/build/
+
+# Signing keys: never commit these
+*.keystore
+*.jks
+export_credentials.cfg
+
+# Blender
+*.blend1
+*.blend2
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
