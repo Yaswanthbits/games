@@ -155,7 +155,7 @@ def build(out_dir, blend_dir, preview_dir=None):
     C.bake_cycle(arm, 'rear', 72, rear, loop=False)
     C.bake_cycle(arm, 'die', 48, die, loop=False)
     weak = [Q.weak_point('belly', 'spine', (0, -0.2, 1.22), (0, 0.4, -1), 0.42, 'Belly'),
-            Q.weak_point('heart', 'chest', (0, 1.05, 1.75), (0, 1, -0.3), 0.30, 'Heart'),
+            Q.weak_point('heart', 'chest', (0, 1.25, 2.0), (0, 1, -0.1), 0.32, 'Heart'),
             Q.weak_point('eye_r', 'head', (0.52, 2.08, 2.96), (1, 0.5, 0.1), 0.13, 'Eye'),
             Q.weak_point('eye_l', 'head', (-0.52, 2.08, 2.96), (-1, 0.5, 0.1), 0.13, 'Eye')]
     meta = Q.hit_meta(SPEC, weak=weak, anim_speed={'walk': 1.6, 'run': 4.2})
